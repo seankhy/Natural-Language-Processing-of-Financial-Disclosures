@@ -215,7 +215,7 @@ Hsun-Yu Kuo – Collaborator (Read, Write) kuohsu@oregonstate.edu
 
 Trinity Paulson – Collaborator (Read, Write) paulsotr@oregonstate.edu
 
-Dr. Blackburne – Project Partner (Read, view-only)
+Terrence Blackburne – Project Partner (Read, view-only)
 
 
 ## Branching flow:
