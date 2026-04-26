@@ -3,16 +3,7 @@
 ## Project Description
 Develop a user friendly application to translate a large set of documents into English and to perform topic analysis on them.
 
-## Team Roster & Contacts
-Rithik Reddy – Admin (full access) nibbarar@oregonstate.edu
 
-Norman O’Brien – Collaborator (Read, Write) obrienno@oregonstate.edu 
-
-Hsun-Yu Kuo – Collaborator (Read, Write) kuohsu@oregonstate.edu
-
-Trinity Paulson – Collaborator (Read, Write) paulsotr@oregonstate.edu
-
-Dr. Blackburne – Partner (Read, view-only)
 
 ## LICENSE
 pending partner confirmation
@@ -217,5 +208,22 @@ The program will print the extracted text or save it to an output file (dependin
 | Risk / Compliance | 82 | 0.29% |
 | Market / Operations | 338 | 1.19% |
 
+
+
+
+
+## Team Roster & Contacts
+If you have any questions, please feel free to contact us at any of the emails below.
+
+
+Rithik Reddy – Admin (full access) nibbarar@oregonstate.edu
+
+Norman O’Brien – Collaborator (Read, Write) obrienno@oregonstate.edu 
+
+Hsun-Yu Kuo – Collaborator (Read, Write) kuohsu@oregonstate.edu
+
+Trinity Paulson – Collaborator (Read, Write) paulsotr@oregonstate.edu
+
+Dr. Blackburne – Project Partner (Read, view-only)
 
 
