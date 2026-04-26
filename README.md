@@ -163,7 +163,7 @@ Download via:
 
 ---
 
-## 🧠 Topic Modeling with BERTopic
+# 🧠 Topic Modeling with BERTopic
 
 This project uses **BERTopic**, a modern topic modeling technique, to discover patterns and themes within financial text data.
 
