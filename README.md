@@ -209,9 +209,12 @@ Once all paths are correctly set, click **Run All** in the Jupyter Notebook. The
 This pipeline is designed for large-scale financial filings. Ensure that a sufficient number of files are provided before running the notebook. Running the pipeline with too few filings may result in errors.
 
 ## 📸 Example Output
+<div align="center">
+<img width="1212" height="97.5" alt="Screenshot 2026-04-26 at 4 10 07 PM" src="https://github.com/user-attachments/assets/f74dacee-1183-4c65-96ba-3b589c19db45" />
 
-<img width="808" height="65" alt="Screenshot 2026-04-26 at 4 10 07 PM" src="https://github.com/user-attachments/assets/f74dacee-1183-4c65-96ba-3b589c19db45" />
-<img width="311" height="135" alt="Screenshot 2026-04-26 at 4 09 26 PM" src="https://github.com/user-attachments/assets/a15f7397-855c-4939-8b72-5d199ebd6d91" />
+<img width="611" height="335" alt="Screenshot 2026-04-26 at 4 09 26 PM" src="https://github.com/user-attachments/assets/a15f7397-855c-4939-8b72-5d199ebd6d91" />
+</div>
+
 
 ## Team Roster & Contacts
 If you have any questions, please feel free to contact us at any of the emails below.
