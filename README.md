@@ -195,7 +195,7 @@ Financial disclosures are complex and time-consuming to analyze. This system:
 
 After downloading the required files, place them in a folder located within the main project directory.
 
-Navigate to the `se_BERTopic` pipeline folder and open the Jupyter Notebook.
+Navigate to the `sec_bertopic_pipeline.ipynb` pipeline folder and open the Jupyter Notebook.
 
 Before running the notebook, update the following paths:
 
