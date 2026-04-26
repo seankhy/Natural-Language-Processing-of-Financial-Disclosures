@@ -1,15 +1,10 @@
 # Natural Language Processing of Financial Disclosures
 
 ## Project Description
-Develop a user friendly application to translate a large set of documents into English and to perform topic analysis on them.
 
 
+## Key Features
 
-## LICENSE
-pending partner confirmation
-
-## Branching flow:
-feature/* → PR → ≥ 1 review → merge
 
 ---
 <br />
@@ -182,15 +177,6 @@ Financial disclosures are complex and time-consuming to analyze. This system:
 - Reduces manual effort and improves efficiency  
 
 ---
-
-## ✨ Key Features
-
-- 📈 **Large-Scale Processing** — Efficiently handles tens of thousands of documents  
-- 🌍 **Automatic Language Detection** — Supports both English and foreign-language filings  
-- 📁 **Structured Outputs** — Generates clean CSV files for further analysis  
-- 🔄 **Scalable Pipeline** — Designed for extensibility and integration with APIs  
-- ⚡ **Efficient Topic Extraction** — Quickly identifies meaningful patterns in financial text  
-
 ### 🛠️ Running the BERTopic Pipeline
 
 After downloading the required files, place them in a folder located within the main project directory.
@@ -227,6 +213,14 @@ Norman O’Brien – Collaborator (Read, Write) obrienno@oregonstate.edu
 Hsun-Yu Kuo – Collaborator (Read, Write) kuohsu@oregonstate.edu
 
 Trinity Paulson – Collaborator (Read, Write) paulsotr@oregonstate.edu
+
+
+## Branching flow:
+feature/* → PR → ≥ 1 review → merge
+
+
+## LICENSE
+pending partner confirmation
 
 Dr. Blackburne – Project Partner (Read, view-only)
 
