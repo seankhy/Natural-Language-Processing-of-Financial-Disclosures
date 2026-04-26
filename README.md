@@ -163,54 +163,55 @@ Download via:
 
 ---
 
+## 🧠 Topic Modeling with BERTopic
 
+This project uses **BERTopic**, a modern topic modeling technique, to discover patterns and themes within financial text data.
 
-## Prepare your input file:
+Instead of manually reviewing thousands of filings, the model groups documents into meaningful topics based on language patterns. This enables users to quickly identify trends, risks, and key areas of discussion across a large dataset.
 
-Place your `.txt` document (for example: sample_8K.txt) inside the project folder.
-Open the scraper script (e.g., scraper_basic.py) and update the filename variable at the top of the file to match your document name:
-file_name = "sample_8K.txt"
-### Run the scraper:
-```bash
-python scraper_basic.py
-```
-### View output:
+### 🔍 What It Does
+- Processes **30,000+ financial filings**
+- Identifies key topics across documents
+- Extracts representative keywords for each topic
+- Maps each document to its most relevant topic
 
-The program will print the extracted text or save it to an output file (depending on the current configuration).
-### **Top 15 Most Common Words in This Filing**
-
-| Word | Frequency | Percentage of Total Words |
-|------|------------|----------------------------|
-| other | 301 | 1.06% |
-| cash | 214 | 0.75% |
-| services | 212 | 0.75% |
-| december | 208 | 0.73% |
-| billion | 200 | 0.70% |
-| net | 184 | 0.65% |
-| tax | 183 | 0.64% |
-| including | 181 | 0.64% |
-| sales | 181 | 0.64% |
-| income | 171 | 0.60% |
-| operating | 165 | 0.58% |
-| which | 165 | 0.58% |
-| financial | 147 | 0.52% |
-| costs | 133 | 0.47% |
-| customers | 129 | 0.45% |
+### 📊 Why It Matters
+Financial disclosures are complex and time-consuming to analyze. This system:
+- Helps analysts quickly understand large datasets  
+- Identifies recurring financial themes  
+- Reduces manual effort and improves efficiency  
 
 ---
 
-### **Estimated Topic Distribution**
+## ✨ Key Features
 
-| Topic | Word Count | Percentage of Total |
-|--------|-------------|--------------------|
-| Financial Performance | 543 | 1.91% |
-| Management / Leadership | 131 | 0.46% |
-| Risk / Compliance | 82 | 0.29% |
-| Market / Operations | 338 | 1.19% |
+- 📈 **Large-Scale Processing** — Efficiently handles tens of thousands of documents  
+- 🌍 **Automatic Language Detection** — Supports both English and foreign-language filings  
+- 📁 **Structured Outputs** — Generates clean CSV files for further analysis  
+- 🔄 **Scalable Pipeline** — Designed for extensibility and integration with APIs  
+- ⚡ **Efficient Topic Extraction** — Quickly identifies meaningful patterns in financial text  
 
+### 🛠️ Running the BERTopic Pipeline
 
+After downloading the required files, place them in a folder located within the main project directory.
 
+Navigate to the `se_BERTopic` pipeline folder and open the Jupyter Notebook.
 
+Before running the notebook, update the following paths:
+
+- Input path for reading the downloaded files  
+- Output path for storing cleaned files  
+- Output path for saving the final CSV files  
+
+Once all paths are correctly set, click **Run All** in the Jupyter Notebook. The pipeline will process the data, run BERTopic, and generate the output files.
+
+### ⚠️ Important Note
+This pipeline is designed for large-scale financial filings. Ensure that a sufficient number of files are provided before running the notebook. Running the pipeline with too few filings may result in errors.
+
+## 📸 Example Output
+
+<img width="808" height="65" alt="Screenshot 2026-04-26 at 4 10 07 PM" src="https://github.com/user-attachments/assets/f74dacee-1183-4c65-96ba-3b589c19db45" />
+<img width="311" height="135" alt="Screenshot 2026-04-26 at 4 09 26 PM" src="https://github.com/user-attachments/assets/a15f7397-855c-4939-8b72-5d199ebd6d91" />
 
 ## Team Roster & Contacts
 If you have any questions, please feel free to contact us at any of the emails below.
