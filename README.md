@@ -2,8 +2,30 @@
 
 ## Project Description
 
+Natural Language Processing of Financial Disclosures (NLP) is a research-focused NLP pipeline designed to automate the analysis of SEC financial filings such as 10-K and 8-K reports. The program enables researchers to generate structured output that identifies key topics in large volumes of financial disclosures. It is built to run locally in Jupyter environments and is optimized for batch processing at scale, producing CSV outputs that map each filing to extracted topics.
 
 ## Key Features
+
+1. Data Acquisition
+   - Pulls SEC filings via WRDS (Wharton Research Data Services)
+
+2. Robust Text Preprocessing
+   - Removes boilerplate and noisy sections
+   - Chunks long filings into manageable inputs
+
+3. Topic Modeling with BERTopic
+   - Uses embedding-based clustering to extract meaningful topics
+   - Outputs topic IDs and associated keywords for each document
+
+4. Gemini Integration
+   - Improves interpretability of model outputs
+   - Translates non-English filings
+
+5. Structured Data Export
+   - Outputs results as clean CSV files
+
+6. Scalable Batch Processing
+   - Designed for large datasets
 
 
 ---
