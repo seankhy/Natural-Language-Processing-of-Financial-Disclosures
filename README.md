@@ -225,10 +225,113 @@ This pipeline is designed for large-scale financial filings. Ensure that a suffi
 *Figure 2: Each document mapped to its corresponding topic and relevance score.*
 </div>
 
+---
+
+# 🤖 Gemini AI Summarization of BERTopic Outputs
+
+After BERTopic assigns topics and keywords to each filing, the results are passed through the **Gemini AI API** to generate readable summaries of each identified topic cluster.
+
+This step bridges the gap between raw model output (topic IDs and keyword lists) and actionable financial insight — turning clusters into descriptions that anyone analyizing it can more easily interpret.
+
+### 🔍 What It Does
+- Recieves the BERTopic output for the given dataset (iterating through a file containing all of the outputs)
+- Returns a concise natural language summary for each topic
+- Appends summaries to the final CSV output alongside topic IDs and scores
+
+### 📊 Why It Matters
+BERTopic keywords alone (such as *"revenue, quarter, growth, guidance"*) require domain expertise to interpret at scale. The Gemini summarization:
+- Converts keyword clusters into readable topic labels
+- Enables stakeholders to understand model outputs
+- Supports translation of non-English filings into English summaries
+
+---
+
+### 🛠️ Setup
+
+Install the required package if not already installed:
+
+```bash
+pip install google-generativeai
+```
+
+Add your Gemini API key as a local environment variable before running the notebook.
+Example video: https://www.youtube.com/watch?v=Z2k7ZBMZT3Y 
+
+---
+
+### ▶️ Running Summarization
+
+Gemini summarization runs automatically as the final stage of `sec_bertopic_pipeline.ipynb` after BERTopic completes.
+
+It can also be run by itself by only running the seciton that it is in.
+
+Before running, confirm the following in the notebook:
+
+- Your environment variable name is correct so that the Gemini API key can be accessed
+- The BERTopic output folder/CSV path is correctly set as the summarization input
+
+Once paths are set, click **Run All** — summarization will execute after topic modeling finishes.
+
+---
+
+### ⚠️ Important Notes
+- Requires a valid **Google Gemini API key** (obtainable at [aistudio.google.com](https://aistudio.google.com))
+- API usage is subject to **rate limits** — large batches may require throttling between requests
+
+---
+
+# 🌐 DeepL Translation (Optional)
+
+For working with non-English filings, this pipeline includes optional integration with the **DeepL API** to translate raw filing text before it is passed into BERTopic or Gemini summarization.
+
+DeepL provides a dedicated, accurate translation step for when more precise or auditable translations are required upstream in the pipeline.
+
+### 🔍 What It Does
+- Translates filing text to English using the DeepL API
+- Translated text can be passed into BERTopic and Gemini
+- Preserves original text alongside translated output in the final CSV
+
+### 📊 Why It Matters
+Financial disclosures from non-US registrants are frequently filed in languages other than English. DeepL translation:
+- Ensures non-English filings are accurately represented in topic modeling
+- Improves clustering quality by standardizing all input to English
+- Gives stakeholders a transparent, auditable translation step separate from AI summarization
+
+---
+
+### 🛠️ Setup
+
+Install the required package if not already installed:
+
+```bash
+pip install deepl
+```
+
+Add your DeepL API key as a local environment variable before running.
+Example video: https://www.youtube.com/watch?v=Z2k7ZBMZT3Y 
+
+---
+
+### ▶️ Running Translation
+
+DeepL translation is **disabled by default**. To enable it, set the following flag near the top of `sec_bertopic_pipeline.ipynb`:
+
+```python
+USE_DEEPL_TRANSLATION = True
+```
+
+When enabled, translation will run automatically before topic modeling begins. All filing text will be translated to English prior to being passed into BERTopic or Gemini.
+
+---
+
+### ⚠️ Important Notes
+- Requires a valid **DeepL API key** (obtainable at [deepl.com/pro-api](https://www.deepl.com/pro-api))
+- DeepL offers a **free tier** with a 500,000 character/month limit — sufficient for moderate batch sizes
+- For large datasets, monitor usage carefully to avoid exceeding plan limits
+- If DeepL is disabled, non-English filings will fall back to Gemini's built-in translation during summarization
 
 ## Team Roster & Contacts
 If you have any questions, please feel free to contact us at any of the emails below.
-
 
 Rithik Reddy – Admin (full access) nibbarar@oregonstate.edu
 
