@@ -196,7 +196,8 @@ This pipeline is designed for large-scale financial filings. Ensure that a suffi
 
 ## 📸 Example Output
 <div align="center">
-<img width="1012" height="97.5" alt="Screenshot 2026-04-26 at 4 10 07 PM" src="https://github.com/user-attachments/assets/f74dacee-1183-4c65-96ba-3b589c19db45" />
+<img width="912" height="97.5" alt="Screenshot 2026-04-26 at 4 10 07 PM" src="https://github.com/user-attachments/assets/f74dacee-1183-4c65-96ba-3b589c19db45" />
+ 
 *Figure 1: Topics identified from financial disclosure documents using BERTopic.*
 <img width="611" height="335" alt="Screenshot 2026-04-26 at 4 09 26 PM" src="https://github.com/user-attachments/assets/a15f7397-855c-4939-8b72-5d199ebd6d91" />
 *Figure 2: Each document mapped to its corresponding topic and relevance score.*
